@@ -1,10 +1,9 @@
-## `GET /api/column`
+## `GET /api/column/list/{ListId}`
 
 Описание: Получение списка колонок указанного листа
 
 Параметры:
 * token : String : Токен
-* listid : Long : Id листа
 
 Ответы:
 * Статус: 200  
